@@ -1,0 +1,33 @@
+/* EMBERDEEP page shell: one centred 1280x720 stage on a mine-dark backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background: radial-gradient(1100px 620px at 50% 38%, #1d2440 0%, #0b0e1d 58%, #05070f 100%);
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+#stage { position: relative; line-height: 0; }
+#game-canvas {
+  width: min(1280px, 100vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 176, 84, 0.22);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  position: absolute;
+  inset: auto 0 18px 0;
+  margin: 0;
+  text-align: center;
+  color: #f4c87e;
+  font-size: 15px;
+  line-height: 1.4;
+  pointer-events: none;
+}
